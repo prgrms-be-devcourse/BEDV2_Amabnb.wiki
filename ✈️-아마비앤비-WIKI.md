@@ -1,5 +1,13 @@
-> 에어비앤비 API 클론코딩
+<br/>
+
 ### 📔 [Amabnb Notion Page](https://www.notion.so/backend-devcourse/687c68a23cbd49fa8c825beb2b47dda7)  
+
+<br/>
+
+## 🔹 프로젝트의 기획 및 설명
+> 에어비앤비 API 클론코딩
+
+<br/>
 
 ## 🔹 팀 구성   
 <table>
@@ -48,6 +56,8 @@
 
 </table>
 
+<br/>
+
 ## 🔹 기술 스택
 Spring Boot 2.7.0  
 java 17  
@@ -66,6 +76,8 @@ Github
 Slack  
 Notion  
 
+<br/>
+
 ## 🔹 기능 정의
 - SNS 회원가입
 - 서비스 가입자 대상 서비스 이용 정책 (비회원 서비스 접근 제한)
@@ -78,9 +90,7 @@ Notion
 - 이미지 업로드 기능
 - 지속적인 통합(Continuous Integration)구축
 
-## 🔹 프로젝트의 기획 및 설명
-
-> ERD
+## 🔹 ERD
 
 ![image](https://user-images.githubusercontent.com/41179265/177434430-89724cd3-f14f-424e-8a20-0587bba01203.png)
 
