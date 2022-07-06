@@ -51,7 +51,7 @@
 ## 🔹 기술 스택
 Spring Boot 2.7.0  
 java 17  
-Gradle  
+Gradle 7.4.1  
 data Jpa, QueryDsl  
 Rest-Docs  
 Junit 5  
@@ -84,11 +84,12 @@ Notion
 
 ![image](https://user-images.githubusercontent.com/41179265/177434430-89724cd3-f14f-424e-8a20-0587bba01203.png)
 
+## 🔹 자동화 API 문서
+- RestDocs
+- [api 스펙 프로토타입](https://www.notion.so/backend-devcourse/b1433ba639794798b4b0fe6e15fd5aad?v=47bf32d7a10a4bc6b0eb70b510a070c9)
+
 ## 🔹 프로젝트 주요 관심사 (목적)
 - 기술적 선택 이유
 - 애자일 문화 
 - 프로젝트 관리
-
-## 🔹 자동화 API 문서
-- RestDocs
-- [api 스펙 프로토타입](https://www.notion.so/backend-devcourse/b1433ba639794798b4b0fe6e15fd5aad?v=47bf32d7a10a4bc6b0eb70b510a070c9)
+- 객체지향과 클린코드
