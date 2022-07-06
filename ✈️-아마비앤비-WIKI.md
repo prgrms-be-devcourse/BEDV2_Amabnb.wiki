@@ -47,7 +47,7 @@
 
 </table>
 
-## 🔹 사용된 기술 스택
+## 🔹 기술 스택
 Spring Boot 2.7.0  
 java 17  
 Gradle  
