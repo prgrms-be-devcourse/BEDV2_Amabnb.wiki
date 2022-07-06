@@ -1,14 +1,8 @@
-<br/>
-
 ### 📔 [Amabnb Notion Page](https://www.notion.so/backend-devcourse/687c68a23cbd49fa8c825beb2b47dda7)  
-
 <br/>
 
 ## 🔹 프로젝트의 기획 및 설명
 > 에어비앤비 API 클론코딩
-
-<br/>
-
 ## 🔹 팀 구성   
 <table>
   <tr>
@@ -55,8 +49,6 @@
   </tr>
 
 </table>
-
-<br/>
 
 ## 🔹 기술 스택
 Spring Boot 2.7.0  
