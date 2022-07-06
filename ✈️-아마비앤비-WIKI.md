@@ -1,4 +1,5 @@
 > 에어비앤비 API 클론코딩
+### 📔 [Amabnb Notion Page](https://www.notion.so/backend-devcourse/687c68a23cbd49fa8c825beb2b47dda7)  
 
 ## 🔹 팀 구성   
 <table>
@@ -78,7 +79,6 @@ Notion
 - 지속적인 통합(Continuous Integration)구축
 
 ## 🔹 프로젝트의 기획 및 설명
-- [Amabnb Notion Page](https://www.notion.so/backend-devcourse/687c68a23cbd49fa8c825beb2b47dda7)
 
 > ERD
 
