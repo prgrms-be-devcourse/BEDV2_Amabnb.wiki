@@ -72,9 +72,9 @@ AWS S3
 Jenkins  
 
 ## 🔹 커뮤니케이션
-Github  
-Slack  
-Notion  
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=Plastic&logo=github&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=Plastic&logo=slack&logoColor=white)
+![notion](https://img.shields.io/badge/notion-eeeeee?style=flat-square&logo=notion&logoColor=black)
 
 <br/>
 
