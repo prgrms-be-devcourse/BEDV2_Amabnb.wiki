@@ -90,8 +90,7 @@
 - RestDocs
 - [api 스펙 프로토타입](https://www.notion.so/backend-devcourse/b1433ba639794798b4b0fe6e15fd5aad?v=47bf32d7a10a4bc6b0eb70b510a070c9)
 
-## 🔹 프로젝트 주요 관심사 (목적)
-- 기술적 선택 이유
-- 애자일 문화 
-- 프로젝트 관리
+## 🔹 프로젝트 주요 관심사
+- [기술적 선택 이유](https://github.com/prgrms-be-devcourse/BEDV2_Amabnb/wiki/%F0%9F%9B%A9%EF%B8%8F-02_%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
+- [협업방식 with 애자일](https://github.com/prgrms-be-devcourse/BEDV2_Amabnb/wiki/%F0%9F%9B%A9%EF%B8%8F-01_%ED%98%91%EC%97%85%EB%B0%A9%EC%8B%9D) 
 - 객체지향과 클린코드
