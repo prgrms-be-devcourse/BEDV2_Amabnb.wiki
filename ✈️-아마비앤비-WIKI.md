@@ -51,17 +51,17 @@
 </table>
 
 ## 🔹 기술 스택
-Spring Boot 2.7.0  
-java 17  
-Gradle 7.4.1  
-data Jpa, QueryDsl  
-Rest-Docs  
-Junit 5  
-Jwt  
-Oauth2  
-SpringSecurity  
-AWS S3  
-Jenkins  
+* Spring Boot 2.7.0  
+* java 17  
+* Gradle 7.4.1  
+* data Jpa, QueryDsl  
+* Rest-Docs  
+* Junit 5  
+* Jwt  
+* Oauth2  
+* SpringSecurity  
+* AWS S3  
+* Jenkins  
 
 ## 🔹 커뮤니케이션
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=Plastic&logo=github&logoColor=white)
