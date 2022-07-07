@@ -1,1 +1,1 @@
-(준비중)
+# [API 문서](https://kimziou77.github.io/BEDV2_Amabnb/)
