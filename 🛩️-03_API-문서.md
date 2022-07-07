@@ -1,1 +1,1 @@
-## [📄 API 문서](https://kimziou77.github.io/BEDV2_Amabnb/)  
+### [📄 Rest-docs ](https://kimziou77.github.io/BEDV2_Amabnb/)  
